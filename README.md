@@ -8,7 +8,7 @@
 
 | Главное окно терминала | Карта регистров Modbus RTU |
 | :---: | :---: |
-| <img width="1363" height="879" alt="Главное окно COMTerminal" src="https://github.com/user-attachments/assets/be32998b-d3db-44b0-a700-b38543f6efc2" /> | <img width="1219" height="886" alt="Карта регистров Modbus RTU" src="https://github.com/user-attachments/assets/d2ee4059-18d6-4855-a1c2-230c8c4d907d" /> |
+| <img width="1219" height="886" alt="Карта регистров Modbus RTU" src="https://github.com/user-attachments/assets/d2ee4059-18d6-4855-a1c2-230c8c4d907d" /> | <img width="1363" height="879" alt="Главное окно COMTerminal" src="https://github.com/user-attachments/assets/be32998b-d3db-44b0-a700-b38543f6efc2" /> |
 
 ## Основные возможности
 
