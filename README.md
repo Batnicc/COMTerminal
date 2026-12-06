@@ -44,17 +44,3 @@
 * **Готовая версия:** скачайте скомпилированный `.exe` файл из раздела [Releases](../../releases).
 * **Из исходников:** установите AutoHotkey v2.0.19+ и запустите `src/COMTerminal.ahk`.
 
-
----
-
-<details>
-<summary><sub>Теги и описание для поиска / English Summary</sub></summary>
-
-<sub>
-<b>Для каких задач подходит:</b> монитор и сниффер COM-порта (COM port monitor / sniffer), терминал RS-485 / RS-232 для Windows, опрос и тестирование устройств Modbus RTU (датчики, ПЛК, частотные преобразователи), эмулятор Modbus Master и Slave с генератором сигналов, сканер сети и регистров Modbus, калькулятор контрольных сумм CRC-8 / CRC-16 / Modbus RTU, конвертер HEX во Float (IEEE 754) с выбором порядка байт (Big Endian / Little Endian), серийный плоттер (Serial Plotter) для построения графиков в реальном времени.
-<br><br>
-<b>English Summary:</b> COMTerminal is a lightweight, dual-process Serial / COM Port Terminal, RS-485 sniffer, and Modbus RTU Protocol Analyzer for Windows written in AutoHotkey v2. Features include USB-COM auto-detection, baud rates up to 3,000,000 bps, automatic packet merging/splitting via CRC validation, real-time multi-format parsing (HEX, DEC, BIN, ASCII, WORD, INT, DWORD, DINT, IEEE 754 Float), Modbus RTU Master/Slave simulator, register scanner, custom CRC-8/CRC-16 calculator, and GDI+ real-time serial plotter.
-</sub>
-
-</details>
-
