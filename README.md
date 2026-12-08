@@ -1,4 +1,4 @@
-# COMTerminal v4.7
+# COMTerminal v4.8
 
 Терминал для работы с последовательными портами (COM / USB-COM) и отладки устройств по протоколу **Modbus RTU** под Windows. Написан на **AutoHotkey v2**.
 
