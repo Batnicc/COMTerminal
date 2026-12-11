@@ -1,4 +1,4 @@
-# COMTerminal v4.8
+# COMTerminal
 
 **Русский** | [English](README.en.md)
 
