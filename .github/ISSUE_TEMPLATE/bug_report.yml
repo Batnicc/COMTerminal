@@ -1,0 +1,77 @@
+name: Bug report / Сообщение об ошибке
+description: Проблема с COM-портом, Modbus RTU, CRC или графиками
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Опишите проблему и приложите настройки порта и HEX-дамп — так её получится быстрее воспроизвести.
+
+  - type: dropdown
+    id: run_mode
+    attributes:
+      label: Способ запуска / Run mode
+      options:
+        - Готовый .exe из Releases
+        - Исходники src/COMTerminal.ahk (AutoHotkey v2)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Версия COMTerminal и ОС / Version & OS
+      placeholder: "например: v4.8, Windows 10 x64, AHK v2.0.19"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Раздел / Module
+      options:
+        - COM-порт / приём (ASyncCOMPort)
+        - Парсинг байтов / порядок байт (3210, 1032, 2301, 0123)
+        - Генератор CRC / склейка и разделение пакетов
+        - Modbus RTU (конструктор, скан, карта регистров Master/Slave)
+        - Графики (GDI+)
+        - Интерфейс / другое
+    validations:
+      required: true
+
+  - type: input
+    id: port_settings
+    attributes:
+      label: Настройки порта и адаптер / Port settings & adapter
+      placeholder: "например: COM5 (CH340), 115200 8N1, ReadIntervalTimeout=10"
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения / Steps to reproduce
+      placeholder: |
+        1. Открыть порт...
+        2. Выбрать режим...
+        3. Отправить пакет...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Ожидаемое и фактическое поведение / Expected vs Actual
+      placeholder: Что должно было произойти и что получилось на самом деле.
+    validations:
+      required: true
+
+  - type: textarea
+    id: hex_dump
+    attributes:
+      label: HEX-дамп, CRC или файл сессии / HEX dump or session export
+      render: text
+      placeholder: "01 03 00 00 00 02 C4 0B"
+    validations:
+      required: false
